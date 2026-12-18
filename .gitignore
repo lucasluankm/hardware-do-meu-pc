@@ -1,0 +1,5 @@
+# Nunca publicar a chave de assinatura nem artefatos de build.
+*.keystore
+build/
+*.apk
+.keystore-pass.env
